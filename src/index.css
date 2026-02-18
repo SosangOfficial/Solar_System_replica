@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-space: #010103;
+  --font-display: "Inter", sans-serif;
+}
+
+/* THE SECRET SAUCE: Force every layer to be 100% height */
+:root, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #010103;
+}
+
+/* Ensure the Canvas behaves like a background */
+canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Cinematic text smoothing */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
